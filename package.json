@@ -1,0 +1,11 @@
+{
+  "name": "greenranch",
+  "version": "1.0.0",
+  "description": "Site about the best Stable in Belarus.",
+  "scripts": {
+    "fmt": "npx prettier . --write"
+  },
+  "devDependencies": {
+    "prettier": "3.10.3"
+  }
+}
